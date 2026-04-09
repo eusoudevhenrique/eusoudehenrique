@@ -25,4 +25,4 @@ Busco minha primeira oportunidade na área de tecnologia para aplicar meus conhe
 ---
 
 ## 📫 Contato
-- LinkedIn: (coloca seu link aqui)
+- LinkedIn: (www.linkedin.com/in/henrique-ribeiro-tech)
